@@ -1,12 +1,7 @@
 # Team Work Notation
 
-
-## Task management & Talking
-All working goes in private chat repository ([repo](https://github.com/Intelektika-team-org/Tack-Management/))
-
-
 ## Project Working
-Projects distributing only under HOPL license (human-only public license), based on mit, or Apache 2.0.
+Projects distributing only under HOPL license (human-only public license), based on mit, or Apache 2.0. For truly large-scale projects, a council of founders and developers is convened to select a license. There are no restrictions on this process.
 
 HOPL text: 
 ```
